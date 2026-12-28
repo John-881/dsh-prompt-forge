@@ -218,7 +218,7 @@ node tools/eval.mjs --limit 4 --gap 0
 
 ## 兼容与限制
 
-- 实测于 **DSH 0.2.1-rc.5 / Node 22**；`engines` 声明 `dsh >= 0.2.0-rc.2 < 0.3.0`。
+- 兼容区间：`engines.dsh` 声明 `dsh >= 0.2.0-rc.2 < 0.5.0-0`（0.1.2 起，保留 `<0.5.0-0` 上界；2026-12-28 已在 DSH 0.4.0-rc.1 / Node 24 下验过兼容门禁通过、宿主热重载 `events.jsonl` 出现 `event=apply`、`dsh-client-ui-conversation` 仍含 `conversation.input.right` / `.dock` / `.overlay` 三个槽位）。Node 要求 `>=22.6`。
 - 桌面版界面跑在 `dsh-app://` 协议上，Electron 会把非静态资源路径转发给宿主 HTTP 服务——所以相对路径 `fetch` 通，但宿主侧同源校验必须**显式接受** `dsh-app://app` 与 `Origin: null`（本插件已处理，测试覆盖三种 Origin）。
 - 宿主半改动必须重启；只有 `lib/client.js` 走 HMR。
 - 不做流式写入草稿：SSE 用于进度展示（已收字符数），结果一次性落盘，避免草稿被反复改写。

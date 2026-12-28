@@ -2,6 +2,19 @@
 
 版本号遵循 [SemVer](https://semver.org/lang/zh-CN/)。`0.x` 期间次版本号可能带不兼容变更。
 
+## [0.1.2] - 2026-12-28
+
+### 变更
+
+- 兼容性声明放宽到 `>=0.2.0-rc.2 <0.5.0-0`（`engines.dsh` 与 `dsh.compatibility.dsh` 两处同步），适配 DSH 0.4.0-rc.1 的兼容门禁：旧区间 `<0.4.0-0` 在 semver 预发布规则下不满足 `0.4.0-rc.1`，插件会被宿主静默跳过
+- 复验 DSH 0.4.0-rc.1 的 `dsh-client-ui-conversation` 客户端 bundle：插件依赖的 `conversation.input.right` / `.dock` / `.overlay` 槽位仍存在
+
+## [0.1.1] - 2026-12-13
+
+### 变更
+
+- 兼容性声明放宽到 `>=0.2.0-rc.2 <0.4.0-0`，覆盖 DSH 0.3.0-rc.1（宿主升级后实测：`conversation.input.right` / `.dock` / `.overlay` 三个槽位仍在，客户端与宿主半均正常加载）。
+
 ## [0.1.0] - 2026-11-02
 
 首个公开版本。能力对齐 WorkBuddy「增强提示词」，并在引用保真、双向改写、效果可测三处做深。

@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-forge",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "DeepSeek Harness 输入框提示词增强：就地改写、8s 可撤销、双向（补齐/收紧）、引用 chip 结构保真、效果可测。",
   "type": "module",
   "main": "lib/index.js",
@@ -32,7 +32,7 @@
   "license": "MIT",
   "engines": {
     "node": ">=22.6",
-    "dsh": ">=0.2.0-rc.2 <0.3.0"
+    "dsh": ">=0.2.0-rc.2 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
@@ -42,7 +42,7 @@
       "platform": "web"
     },
     "compatibility": {
-      "dsh": ">=0.2.0-rc.2 <0.3.0",
+      "dsh": ">=0.2.0-rc.2 <0.5.0-0",
       "node": ">=22.6",
       "profiles": [
         "desktop",
